@@ -1,4 +1,8 @@
 <p align="center">
+  <img src=".github/assets/logo.png" width="112" alt="Unit Converter logo" />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/graph.svg?title=Unit+Converter&subtitle=Metric+and+imperial+in+one+click&logo=javascript&mode=dark" />
     <img alt="Unit Converter" src="https://shieldcn.dev/header/graph.svg?title=Unit+Converter&subtitle=Metric+and+imperial+in+one+click&logo=javascript&mode=light" />
