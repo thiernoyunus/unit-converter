@@ -1,35 +1,25 @@
-<p align="center">
-  <img src=".github/assets/logo.png" width="112" alt="Unit Converter logo" />
-</p>
+<p align="center"><img src=".github/assets/logo.png" width="112" alt="Unit Converter app icon"></p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/graph.svg?title=Unit+Converter&subtitle=Metric+and+imperial+in+one+click&logo=javascript&mode=dark" />
-    <img alt="Unit Converter" src="https://shieldcn.dev/header/graph.svg?title=Unit+Converter&subtitle=Metric+and+imperial+in+one+click&logo=javascript&mode=light" />
-  </picture>
-</p>
+<h1 align="center">Unit Converter</h1>
 
-<p align="center">
-  <a href="https://github.com/thiernoyunus/unit-converter"><img alt="JavaScript" src="https://shieldcn.dev/badge/JavaScript-Vanilla-f7df1e.svg?variant=secondary&logo=javascript" /></a>
-  <a href="https://github.com/thiernoyunus/unit-converter"><img alt="Last commit" src="https://shieldcn.dev/github/last-commit/thiernoyunus/unit-converter.svg?variant=secondary" /></a>
-  <a href="https://github.com/thiernoyunus/unit-converter/stargazers"><img alt="Stars" src="https://shieldcn.dev/github/stars/thiernoyunus/unit-converter.svg?variant=secondary" /></a>
-</p>
+<p align="center"><strong>Switch between metric and imperial in one click.</strong></p>
 
-Type a number and convert it both ways between meters/feet, liters/gallons and kilograms/pounds.
+<p align="center">Free · runs in your browser</p>
 
-## Getting started
+![Unit Converter showing 20 converted between meters and feet, liters and gallons, kilograms and pounds](docs/images/unit-converter.jpg)
 
-Install the dependencies and run the project:
+## Type a number, see it three ways
 
-```
-npm install
-npm start
-```
+Enter any number and press **Convert**. You get meters and feet, liters and gallons, and kilograms and pounds, each shown both directions at once.
 
-## Built with
+## Get started
 
-HTML, CSS and JavaScript, run with [Vite](https://vitejs.dev/) (see the Vite docs to learn more about configuring it).
+Open `index.html` in your browser, or follow the steps below to run it locally.
+
+## Build it yourself
+
+Run `npm install`, then `npm start`.
 
 ## Credit
 
-Built as part of a [Scrimba](https://scrimba.com/courses) course. More from Scrimba: [Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack) · [Scrimba Pro](https://scrimba.com/pricing)
+Built as a [Scrimba](https://scrimba.com/courses) course project. More from Scrimba: [Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack) · [Scrimba Pro](https://scrimba.com/pricing)
